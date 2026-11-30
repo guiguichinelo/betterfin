@@ -1,0 +1,13 @@
+{
+  "releaseVersion": "0.1.0-beta.12",
+  "version": "0.1.0.12",
+  "targetAbi": "12.4.0.0",
+  "runtime": "linux-x64",
+  "filename": "plm-0.1.0-beta.12-linux-x64.zip",
+  "sourceUrl": "https://github.com/guiguichinelo/plm_plugin/releases/download/v0.1.0-beta.12/plm-0.1.0-beta.12-linux-x64.zip",
+  "checksum": "fbc3b51aa214448b2d4d48e8e949fbec",
+  "sha256": "9546ec2b91fef7d6940e1fa42e91a7c94647254c49836a83a1cb4301e94ed209",
+  "timestamp": "2026-11-30T04:05:24Z",
+  "sourceCommit": "4b3ab79a3066a04fa944e8c19fea916ab6981eac",
+  "changelog": "Private lists can be assembled from the catalog, manually ordered and played as a sequence with per-user resume. Lists remain private by default and can be published to authenticated server users, followed and revoked. Name/artwork changes propagate; deleted sources retain an unavailable follower reference. Includes permission, privacy, pagination and localization checks."
+}

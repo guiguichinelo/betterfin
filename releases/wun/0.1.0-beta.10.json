@@ -1,0 +1,13 @@
+{
+  "releaseVersion": "0.1.0-beta.10",
+  "version": "0.1.0.10",
+  "targetAbi": "12.4.0.0",
+  "runtime": "linux-x64",
+  "filename": "wun-0.1.0-beta.10-linux-x64.zip",
+  "sourceUrl": "https://github.com/guiguichinelo/wun_plugin/releases/download/v0.1.0-beta.10/wun-0.1.0-beta.10-linux-x64.zip",
+  "checksum": "cfc798bc21d9c6d34da36028d29ccfa3",
+  "sha256": "a8b8e2738c44a47ea84a27ebf9c9f6befab7676172a830e9b56c3272455b4048",
+  "timestamp": "2026-11-30T04:05:43Z",
+  "sourceCommit": "f6390eead9fd0030c67185c474237c2a97060102",
+  "changelog": "Series requests expose whole-series, season and episode scopes with independent participation and explicit whole-series requests. Search handoff, release lifecycle badges and forecasts are included. Administrator queues default to awaiting approval and retain filters during refresh, with bounded concurrent projection."
+}
