@@ -1,0 +1,13 @@
+{
+  "releaseVersion": "0.1.0-beta.13",
+  "version": "0.1.0.13",
+  "targetAbi": "12.4.0.0",
+  "runtime": "linux-x64",
+  "filename": "plm-0.1.0-beta.13-linux-x64.zip",
+  "sourceUrl": "https://github.com/guiguichinelo/plm_plugin/releases/download/v0.1.0-beta.13/plm-0.1.0-beta.13-linux-x64.zip",
+  "checksum": "a4aaf0d9f1370dafe32ad1fa4a4ae52f",
+  "sha256": "876d5cf132c036498b692ba677fd790327e580c64cec86a1e8e437a3162d465e",
+  "timestamp": "2026-11-30T18:52:06Z",
+  "sourceCommit": "f117f94ad3d9f6e42ff43480765003b0eded71b8",
+  "changelog": "Beta for Jellyfin 12.4.0, Linux x64."
+}
