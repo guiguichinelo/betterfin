@@ -1,0 +1,13 @@
+{
+  "releaseVersion": "0.1.0-beta.14",
+  "version": "0.1.0.14",
+  "targetAbi": "12.4.0.0",
+  "runtime": "linux-x64",
+  "filename": "plm-0.1.0-beta.14-linux-x64.zip",
+  "sourceUrl": "https://github.com/guiguichinelo/plm_plugin/releases/download/v0.1.0-beta.14/plm-0.1.0-beta.14-linux-x64.zip",
+  "checksum": "00d72e1aa470c8d128102a0f750f7c9f",
+  "sha256": "1ea5a3316100d6473c9b0bc51f8c10ba49fbe6288ff3f3c4680e0bd5ec819394",
+  "timestamp": "2026-11-30T19:04:29Z",
+  "sourceCommit": "a54a894569d99aafe5bcfa1decfa0a0b375b56e1",
+  "changelog": "Uses Jellyfin's native watched-indicator structure and theme classes in personal lists, shared lists and library Favorites shelves. Removes the fixed cyan background and independent badge positioning. Indicator icons inherit native sizing instead of the PLM toolbar size, and use the native check glyph without duplicate ligatures."
+}
