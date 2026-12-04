@@ -1,0 +1,13 @@
+{
+  "releaseVersion": "0.1.0-beta.15",
+  "version": "0.1.0.15",
+  "targetAbi": "12.4.0.0",
+  "runtime": "linux-x64",
+  "filename": "plm-0.1.0-beta.15-linux-x64.zip",
+  "sourceUrl": "https://github.com/guiguichinelo/plm_plugin/releases/download/v0.1.0-beta.15/plm-0.1.0-beta.15-linux-x64.zip",
+  "checksum": "a1e48d3aacb8c73a99f88262888d2fdf",
+  "sha256": "f9ef9f11f36a1205e4a0f3f433a3f6585f0c7ae2dd25fa9dedd72e90374abda3",
+  "timestamp": "2026-12-04T02:53:05Z",
+  "sourceCommit": "1b1ddac42907abac79fee61921d238a7ffc4b70f",
+  "changelog": "Catalog cards rendered by Jellyfin React now open the PLM Favorites/list picker when their heart is activated, just like legacy details buttons and PLM cards. Previously these hearts bypassed the picker and toggled the native favorite immediately."
+}
