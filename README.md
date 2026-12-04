@@ -17,15 +17,15 @@ release notes. This first catalog deliberately includes a prerelease.
 
 ## Plugins
 
-### Personal Library Manager — beta 17
+### Personal Library Manager — beta 18
 
 ![PLM](assets/plm/thumbnail.png)
 
 Private lists, native favorites, Watch Later, thumbnails and browse filters. Beta 16 adds native progress bars, series completion counts and a paginated in-progress episode dialog. Beta 15 also routes native React catalog hearts to the personal-list picker, preserving favorites until the user chooses a change. Beta 14 uses native watched indicators throughout Favorites, inheriting the installed theme. Beta 13 adds watched indicators, ordered batch selection and per-user rewatch queues that preserve Jellyfin history. Completed entries remain saved but leave pending playback; interrupted rewatches resume their own position. Beta 11 adds visible library views and Genres-style Favorites shelves: click a section heading to open the full scoped list with contextual genres and pagination. Preserves library backdrops, native card dimensions and active navigation state. Beta 8 adds version-aware lists, recoverable unavailable selections and native command fixes, retaining catalog resilience. Original selections are preserved through merge/split. Legacy local-version groups still require a separate repair; this release does not change native split behavior. Wait for its initial baseline; unidentified or ambiguous matches remain pending.
 
 - [Source](https://github.com/guiguichinelo/plm_plugin)
-- [Beta release](https://github.com/guiguichinelo/plm_plugin/releases/tag/v0.1.0-beta.17)
-- Release tag `v0.1.0-beta.17`; Jellyfin catalog/assembly version `0.1.0.17`.
+- [Beta release](https://github.com/guiguichinelo/plm_plugin/releases/tag/v0.1.0-beta.18)
+- Release tag `v0.1.0-beta.18`; Jellyfin catalog/assembly version `0.1.0.18`.
 - **Linux x64 / Jellyfin 12.4.0 only in this beta.** The catalog does not select
   downloads by operating system or CPU; do not install this archive on Windows or ARM.
 - The web interface requires Plugin Pages and File Transformation **3.0.3.0,

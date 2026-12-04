@@ -1,0 +1,13 @@
+{
+  "releaseVersion": "0.1.0-beta.18",
+  "version": "0.1.0.18",
+  "targetAbi": "12.4.0.0",
+  "runtime": "linux-x64",
+  "filename": "plm-0.1.0-beta.18-linux-x64.zip",
+  "sourceUrl": "https://github.com/guiguichinelo/plm_plugin/releases/download/v0.1.0-beta.18/plm-0.1.0-beta.18-linux-x64.zip",
+  "checksum": "622351fb7a8dea720efbf1e2a9e8ba1c",
+  "sha256": "5cf4feb033dba318b8b4b4e1ef09092c9c56d764622993ab69d4fdf1e53f460c",
+  "timestamp": "2026-12-04T07:49:44Z",
+  "sourceCommit": "fda3236aaaff07006bd08bf223c9c4a9b6db95dd",
+  "changelog": "Sets scoped structural progress styles so Favorites bars remain visible when entering directly, before any legacy Jellyfin page has loaded its CSS. Colors continue to inherit the active theme. The browser regression now verifies visible fill dimensions without injecting native indicator styles. Retains beta 17 movie/series progress and React heart integration. No data migration; Jellyfin 12.4.0 / Linux x64.\n"
+}
