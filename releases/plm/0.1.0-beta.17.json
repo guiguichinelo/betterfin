@@ -1,0 +1,13 @@
+{
+  "releaseVersion": "0.1.0-beta.17",
+  "version": "0.1.0.17",
+  "targetAbi": "12.4.0.0",
+  "runtime": "linux-x64",
+  "filename": "plm-0.1.0-beta.17-linux-x64.zip",
+  "sourceUrl": "https://github.com/guiguichinelo/plm_plugin/releases/download/v0.1.0-beta.17/plm-0.1.0-beta.17-linux-x64.zip",
+  "checksum": "7e1444df02f051d07125865a3edc7693",
+  "sha256": "54e2e129dec3240beebb9d81d2a3d22c88a780dab69cfc6f18089f015820c880",
+  "timestamp": "2026-12-04T04:17:54Z",
+  "sourceCommit": "4e81809e2ccd7b5c331cfa12389584f9a8e2a4a8",
+  "changelog": "Retains beta 16 movie and series progress, and fixes the native footer width so movie, series and dialog episode bars have a visible track. Adds a rendered-width/height regression check. No data migration; Jellyfin 12.4.0 / Linux x64.\n"
+}
