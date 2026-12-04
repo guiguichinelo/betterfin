@@ -1,0 +1,13 @@
+{
+  "releaseVersion": "0.1.0-beta.16",
+  "version": "0.1.0.16",
+  "targetAbi": "12.4.0.0",
+  "runtime": "linux-x64",
+  "filename": "plm-0.1.0-beta.16-linux-x64.zip",
+  "sourceUrl": "https://github.com/guiguichinelo/plm_plugin/releases/download/v0.1.0-beta.16/plm-0.1.0-beta.16-linux-x64.zip",
+  "checksum": "ebdb8826a569cd54046123ecd67381a2",
+  "sha256": "02044230d09ae502cb13619c72a5a1753d89d267183fb7c7c7207bb7c4d03ecc",
+  "timestamp": "2026-12-04T04:09:14Z",
+  "sourceCommit": "7805551e2345176acf05aa112ecbeb389b7e6414",
+  "changelog": "Movie cards use native progress bars. Series and season cards show watched/available episode counts and an in-progress episode button. The paginated dialog shows independent episode progress and resumes the selected episode. Totals reflect visible, playable catalog episodes including specials, with alternate versions grouped; they do not forecast future episodes. Watch Later rewatch intent remains separate from watched history."
+}
